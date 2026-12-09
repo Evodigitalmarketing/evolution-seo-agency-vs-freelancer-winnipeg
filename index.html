@@ -45,7 +45,7 @@ h1{font-size:clamp(2rem,4vw,2.9rem);line-height:1.12;letter-spacing:-.02em;margi
 .content th{background:var(--fill)}
 .video{margin-top:2.4em;background:var(--fill);border-radius:16px;padding:20px}
 .video h2{margin-top:0}
-.video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px}.video .yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;cursor:pointer}.video .yt img{display:block;width:100%;height:100%;object-fit:cover}.video .yt-play{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#e00;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.35)}.video .yt-play:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #fff}.video .yt:hover .yt-play{background:#f00}
 .faq details{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:#fff}
 .faq summary{cursor:pointer;list-style:none;padding:16px 48px 16px 20px;font-weight:600;position:relative}
 .faq summary::-webkit-details-marker{display:none}
@@ -72,7 +72,7 @@ h1{font-size:clamp(2rem,4vw,2.9rem);line-height:1.12;letter-spacing:-.02em;margi
 .nap iframe{width:100%;height:240px;border:0;border-radius:12px}
 @media (max-width:900px){.hero-grid,.layout,.nap .wrap{grid-template-columns:1fr;gap:32px}.hero img{width:120px;height:140px;justify-self:start;order:-1}.side{order:0}.city{display:none}.topbar a{white-space:nowrap}.sticky{position:static}.toc{display:none}.hero-grid{padding-top:40px;padding-bottom:40px}}
 h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}.video,.author,.toc,.faq details,.cta{border-radius:var(--r)}
-.hero img.wide{width:360px;height:240px;object-position:50% 50%}.hero-grid:has(img.wide){grid-template-columns:1fr 360px}@media (max-width:900px){.hero img.wide{width:100%;height:auto;max-width:420px}}
+.hero img.wide{width:360px;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:50% 50%}.hero-grid:has(img.wide){grid-template-columns:1fr 360px}@media (max-width:900px){.hero-grid:has(img.wide){grid-template-columns:1fr}.hero img.wide{justify-self:stretch;width:100%;height:auto;max-width:520px}}
 .nap a.gbp{display:inline-block;margin-top:12px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem}.nap a.gbp:hover{background:rgba(255,255,255,.18)}
 .hero img.square{width:260px;height:260px;object-position:50% 50%}@media (max-width:900px){.hero img.square{width:140px;height:140px}}
 </style>
@@ -122,7 +122,7 @@ h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,He
 <h2 id="get-your-free-ai-visibility-ladder-or-book-a-call">Get Your Free AI Visibility Ladder or Book a Call</h2>
 <p>The first step is the same whether you're weighing a freelancer or an agency: find out where your business stands today. Get your free AI Visibility Ladder, or call Evolution Digital Marketing at 204-891-5373 to talk through scope, budget, and next steps. Evolution Digital Marketing is located at 730 St Anne's Rd, Unit E, Winnipeg, MB R2N 0A2.</p>
 <section class="video"><h2 id="video">SEO Agency vs Freelancer: Which Should a Winnipeg Business Hire?</h2>
-<iframe loading="lazy" title="SEO Agency vs Freelancer: Which Should a Winnipeg Business Hire?" src="https://www.youtube.com/embed/_MO0Has_O0A" allowfullscreen></iframe></section>
+<a class="yt" href="https://www.youtube.com/watch?v=_MO0Has_O0A" data-id="_MO0Has_O0A" data-title="SEO Agency vs Freelancer: Which Should a Winnipeg Business Hire?" aria-label="Play video: SEO Agency vs Freelancer: Which Should a Winnipeg Business Hire?"><img src="https://i.ytimg.com/vi/_MO0Has_O0A/hqdefault.jpg" alt="SEO Agency vs Freelancer: Which Should a Winnipeg Business Hire?" width="480" height="360" loading="lazy"><span class="yt-play" aria-hidden="true"></span></a></section><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.yt");if(!a)return;e.preventDefault();var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.id+"?autoplay=1&rel=0";f.title=a.dataset.title;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;a.replaceWith(f)});</script>
 
 <section class="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>Is an SEO agency or a freelancer cheaper?</summary><div class="ans">A freelancer usually costs less. An agency costs more but covers technical SEO, content, links, Google Business Profile and reporting with a team. Evolution Digital Marketing's SEO plans start at $1,500/month for one city.</div></details>
